@@ -1,0 +1,14 @@
+name: apk
+on: {push: {branches: [android], paths-ignore: ['signed/**']}}
+permissions: {contents: write}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: main, path: jeu}
+      - run: bash build.sh
+      - run: |
+          mkdir /tmp/o && cp out/unsigned.apk out/apksigner.jar /tmp/o && cd /tmp/o && git init -q -b apk-out && git config user.name bot && git config user.email bot@users.noreply.github.com && git add . && git commit -qm "APK non signé"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" apk-out
