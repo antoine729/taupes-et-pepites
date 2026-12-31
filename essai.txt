@@ -1,0 +1,25 @@
+Performing Streamed Install
+Success
+Starting: Intent { cmp=com.antoine729.premierhiver/.Main }
+Status: ok
+LaunchState: COLD
+Activity: com.antoine729.premierhiver/.Main
+TotalTime: 3112
+WaitTime: 3342
+Complete
+Starting: Intent { cmp=com.antoine729.premierhiver/.Main }
+Status: ok
+LaunchState: COLD
+Activity: com.antoine729.premierhiver/.Main
+TotalTime: 2524
+WaitTime: 2651
+Complete
+Starting: Intent { cmp=com.antoine729.premierhiver/.Main }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: com.antoine729.premierhiver/.Main
+TotalTime: 0
+WaitTime: 14
+Complete
+           TOTAL PSS:    68199            TOTAL RSS:   199508       TOTAL SWAP PSS:      335
